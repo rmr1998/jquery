@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+
+<style type="text/css">
+    .ucls {
+        font-size: xx-large;
+    }
+</style>
+
+<script>
+
+    $(document).ready(function(){
+
+        $('#btnAdd').click(function(){
+            $('#dvi1').addclass('ucls',900,callBackFn());
+        });
+    function callBackFn() {
+        setTimeout(function(){
+            $('#dvi1').removeClass('ucls');
+        },1000);
+    }
+    
+});
+</script>
+
+<div id="dvi1">
+     wednesday
+</div>
+
+<input type="button" id="btnAdd" value="Add">

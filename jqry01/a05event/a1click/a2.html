@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+
+<script src="../../ulib/min.js"></script>
+
+<script>
+    $(function(){
+        $('div').click(function(evtobj){
+            var s='<br>Event type:' + evtobj.type;
+            s += '<br>Left:' + evtobj.pagex;
+            s += '<br>Top:' + evtobj.pagey;
+            s += '<br>Data:' + evtobj.target.innerHTML;
+            dvop.innerHTML=S;
+        });
+    });
+</script>
+
+<div>sun</div>
+<div>mon</div>
+<div>tue</div>
+<div>wed</div>
+<div>thu</div>
+<div>fri</div>
+<div>sat</div>
+
+<hr>
+<div id="dvop"></div>

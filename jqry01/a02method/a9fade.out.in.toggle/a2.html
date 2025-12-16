@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+
+<script src="../../ulib/min.js"></script>
+
+<script>
+     
+    $(function() {
+        $('#btnFadeOut').click(function() {
+            $('#dvi1').fadeOut();
+            $('#dvi2').fadeOut('slow');
+            $('#dvi3').fadeOut(5000);
+        })
+    });
+
+</script>
+
+<div id="dvi1">
+    sunday
+</div>
+
+<div id="dvi2">
+    monday
+</div>
+
+<div id="dvi3">
+     tuesday
+</div>
+
+<input type="button" id="btnFadeOut" value="Fade out" />

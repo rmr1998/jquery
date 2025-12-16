@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+
+<style>
+    .uc1 {
+        color: red;
+        font-weight: bold;
+        font-style:italic;
+    }
+</style>
+<script src="../../ulib/min.js"></script>
+<script>
+    $(function () {
+        $('#btnAdd').click(function () {
+            $('#dvil').addClass('uc1');
+        });
+
+        $('#btnRemove').click(function () {
+            $('#dvil').removeClass('uc1');
+        })
+    });
+</script>
+
+<div id="dvil">
+    sunday
+</div>
+
+<input type="button" id="btnAdd" value="Add"/>
+<input type="button" id="btnRemove" value="Remove"/>

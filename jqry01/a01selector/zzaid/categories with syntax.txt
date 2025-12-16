@@ -1,0 +1,7 @@
+syntax
+------
+$('element').method('attribute name','attribute value')
+
+$('#id').method('attribute name','attribute value')
+
+$('.class').method('attribute name','attribute value')

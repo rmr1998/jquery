@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+
+<script src="../../ulib/min.js"></script>
+
+<form>
+    username: <input type="text" id="tbx"><br><br>
+    password: <input type="password" id="pwd"><br><br>
+    <input type="submit" value="SignIn"/>
+    <span id="spn"></span>
+</form>
+
+<script>
+    $('form').submit(function(){
+        if(!isValidForm()){
+            event.preventDefault();
+        }
+    });
+
+
+ function isValidForm(){
+    var $uname = $('#tbx').val();
+    var $pwd = $('#pwd').val();
+    if($uname.trim().length == 0) {
+        $('#spn').text("Username is required...!");
+        $('#spn').css("color","red");
+        return false;
+    } else if($pwd.trim().length == 0){
+         $('#spn').text("Password is required...!");
+        $('#spn').css("color","red");
+        return false
+    }
+    else{
+        $('#spn').text("Form submitted...!");
+        $('#spn').css("color","green");
+        return false
+    }
+ }
+  </script> 

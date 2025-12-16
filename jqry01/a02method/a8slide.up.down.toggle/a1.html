@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+
+<script src="../../ulib/min.js"></script>
+
+<script>
+    $(function() {
+        $('#btnSlideup').click(function() {
+            $('#dil').slideup('slow');
+        });
+
+    $('#btnSlideDown').click(function() {
+        $('#dil').slideDown();
+    });  
+    
+    $('#btnSlideToggle').click(function() {
+        $('#dil').slideToggle('fast');
+    })
+
+    });
+
+</script>
+
+<div id="dil">
+    sunday
+</div>
+
+<input type="button" id="btnSlideUp" value="Slide up" />
+<input type="button" id="btnSlideDown" value="Slide down"/>
+<input type="button" id="btnSlideToggle" value="Slide toggle"/>                                    

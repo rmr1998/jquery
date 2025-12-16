@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+
+<script src="../../ulib/min.js"></script>
+
+<script>
+      
+      $(function() {
+        $('#btnFadeOut').click(function() {
+            $('#dvil').fadeOut('slow');
+        });
+
+        $('#btnFadeIn').click(function() {
+            $('#dvil').fadeIn('slow');
+        });
+
+        $('#btnFadeToggle').click(function(){
+            $('#dvil').fadeToggle();
+        })
+      });
+
+</script>
+
+<div id="dvil">
+    monday
+</div>
+
+<input type="button" id="btnFadeOut" value="Fade out" />
+<input type="button" id="btnFadeIn" value="Fade In" />
+<input type="button" id="btnFadeToggle" value="Fade Toggle" />
